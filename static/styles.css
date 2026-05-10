@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* 🌊 Light Blue Background Gradient */
+body {
+    background: linear-gradient(135deg, #dbeafe, #bfdbfe);
+    min-height: 100vh;
+    color: #1e293b;
+    transition: background 0.4s ease, color 0.4s ease;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.app {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 0 10px;
+}
+
+.header h1 {
+    font-size: 28px;
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+#themeToggle {
+    background: #3b82f6;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 12px;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+#themeToggle:hover {
+    transform: scale(1.1);
+    background: #2563eb;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 24px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #1e40af;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.drop-zone {
+    border: 2px dashed #60a5fa;
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    margin: 20px 0;
+    transition: all 0.3s ease;
+    background: rgba(240, 249, 255, 0.6);
+}
+
+.drop-zone:hover {
+    background: rgba(224, 242, 254, 0.8);
+    border-color: #3b82f6;
+}
+
+.drop-zone p {
+    font-weight: 500;
+    color: #1e3a8a;
+}
+
+.drop-zone span {
+    display: block;
+    margin: 8px 0;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.drop-zone input {
+    display: none;
+}
+
+.drop-zone label {
+    display: inline-block;
+    margin-top: 12px;
+    background: #3b82f6;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.drop-zone label:hover {
+    background: #2563eb;
+}
+
+#fileName {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 15px;
+    text-align: center;
+    font-style: italic;
+}
+
+audio {
+    width: 100%;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #3b82f6, #60a5fa);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.2);
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(59, 130, 246, 0.4);
+}
+
+.primary-btn:active {
+    transform: translateY(0);
+}
+
+.section {
+    margin-bottom: 25px;
+}
+
+.text-box {
+    background: rgba(248, 250, 252, 0.8);
+    padding: 20px;
+    border-radius: 15px;
+    line-height: 1.7;
+    font-size: 15px;
+    white-space: pre-wrap; /* Maintains Colab formatting */
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #e2e8f0;
+    color: #334155;
+}
+
+/* Custom Scrollbar */
+.text-box::-webkit-scrollbar {
+    width: 8px;
+}
+.text-box::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+body.dark {
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark .card {
+    background: rgba(30, 41, 59, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+body.dark .header h1 {
+    color: #93c5fd;
+}
+
+body.dark .card h2 {
+    color: #60a5fa;
+}
+
+body.dark .text-box {
+    background: #1e293b;
+    color: #cbd5e1;
+    border-color: #334155;
+}
+
+body.dark .drop-zone {
+    background: rgba(30, 41, 59, 0.5);
+    border-color: #475569;
+}
+
+body.dark .drop-zone p {
+    color: #93c5fd;
+}
+
+body.dark .primary-btn {
+    background: #3b82f6;
+}
